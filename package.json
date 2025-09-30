@@ -1,0 +1,37 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsc && node dist/index.js",
+    "dev": "nodemon index.ts",
+    "test-api": "artillery run test/index.yml",
+    "build": "tsc",
+    "migrate": "ts-node scripts/migrate.ts",
+    "migrate:up": "ts-node scripts/migrate.ts up",
+    "migrate:down": "ts-node scripts/migrate.ts down",
+    "migrate:status": "ts-node scripts/migrate.ts status",
+    "db:setup": "npm run migrate:up"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/pg": "^8.15.5",
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nanoid": "^5.1.6",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3",
+    "redis": "^5.8.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.7"
+  }
+}
